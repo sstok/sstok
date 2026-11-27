@@ -2,6 +2,8 @@
 
 > [!IMPORTANT]  
 > Because of ongoing health problems, all my work is currently hindered. I will try to check for open pull requests regularly, but if I miss one please send a ping (after a one-week waiting period.)
+>
+> Suffice to say I am NOT looking for a job at the moment, so please don't send job offers (at this moment) thank you.
 
 I'm Sebastiaan Stok, from the Netherlands. You might know me from the Symfony community,
 I have been building websites since 2001, and started using PHP in 2003-ish (20+ years now).
