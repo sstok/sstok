@@ -1,22 +1,23 @@
-### Hi there 👋🏼
-
-> [!IMPORTANT]  
-> Because of ongoing health problems, all my work is currently hindered. I will try to check for open pull requests regularly, but if I miss one please send a ping (after a one-week waiting period.)
+> [!IMPORTANT]
 >
-> Suffice to say I am NOT looking for a job at the moment, so please don't send job offers (at this moment) thank you.
+> **Until further notice, I am away until at least February 1st, 2027.**
+>
+> I am not on vacation, far from it. Without going into too much detail (for privacy reasons), the past three years have taken a major toll on my health (both mentally and physically),
+> and I have ignored these warning signals for too long. On top of that, I have experienced severe tragedies in my family that currently demand my full attention.
+>
+> **Therefore, I am taking some much-needed time off from coding.**
+>
+> I truly hope to get back on schedule after all these personal issues are over and I have had enough time for a proper recovery.
+> 
+> 🕰️ **Please respect my time off and DO NOT ping me unless it’s a security issue. Thank you.**
+>
+> 👔 Suffice to say I am NOT looking for a job at the moment, so please don't send job offers (at this moment) thank you.
+
+<!--
+// You know this is Git versioned, right? So why comment all messages?... Oh well.
 
 I'm Sebastiaan Stok, from the Netherlands. You might know me from the Symfony community,
 I have been building websites since 2001, and started using PHP in 2003-ish (20+ years now).
-Yes that includes IE6 and Flash. Oh God the horror!
-
-<!--
-PS. I am NOT looking for a job at the moment, so please don't spam me with job offers thank you. Also don't contact me personally
-when your code or computer is not working, not by email, not by Slack pm's. Just don't, OK?
-
-I migh be slow to respond sometimes.
-
-- 🔭 I’m currently working on <!-- [HubKit](https://github.com/park-manager/hubkit) -- > [Rollerworks Search](https://github.com/rollerworks/search) and [Lifthill](https://github.com/lifthill)
-- ⚡ Fun fact: When I got started I thought SQL table's related to HTML 😳
 -->
 
 <!--
